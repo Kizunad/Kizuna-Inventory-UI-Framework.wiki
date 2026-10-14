@@ -6,6 +6,7 @@
 - [HUD 与槽位栏](HUD-and-Slot-Bars)
 - [主题与背景](Themes-and-Backgrounds)
 - [服务器通信](Server-Communication)
+- [服务端模块与统一路由](Server-Modules)
 - [故障排查](Troubleshooting)
 - [版本与兼容性](Versioning-and-Compatibility)
 - [文档维护](Documentation-Maintenance)
